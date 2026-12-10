@@ -4,6 +4,8 @@
 
 **Rules for AI agents that live in code, not in a prompt.**
 
+<p align="center"><img src="docs/how-it-works.svg" alt="A draft passes the policy lint, gets a per-message approval, then a dry-run-default send; deploys go to preview only; the job ends in a handoff with a number." width="100%"></p>
+
 Four small, tested primitives for running Claude Code agents where a mistake reaches a customer or leaks a number, plus the `CLAUDE.md` contract and agent templates that go with them. Python 3.10+, standard library only.
 
 ```
