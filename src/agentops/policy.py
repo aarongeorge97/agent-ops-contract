@@ -6,9 +6,9 @@ CI log or an agent transcript cannot itself become the leak.
 from __future__ import annotations
 
 import re
+from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterable, Sequence
 
 DEFAULT_SUFFIXES = (".html", ".json", ".md", ".txt", ".py", ".js", ".csv")
 

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agentops"
-version = "0.1.0"
+version = "0.1.1"
 description = "Enforcement primitives for human-in-the-loop Claude Code agents: policy lint, send gate, preview-only deploy, validated handoffs."
 readme = "README.md"
 requires-python = ">=3.10"

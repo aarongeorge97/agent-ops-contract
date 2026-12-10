@@ -1,6 +1,6 @@
 # agent-ops-contract
 
-[![ci](https://github.com/aarongeorge97/agent-ops-contract/actions/workflows/ci.yml/badge.svg)](https://github.com/aarongeorge97/agent-ops-contract/actions/workflows/ci.yml)
+[![ci](https://github.com/aarongeorge97/agent-ops-contract/actions/workflows/ci.yml/badge.svg)](https://github.com/aarongeorge97/agent-ops-contract/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aarongeorge97/agent-ops-contract/badge)](https://scorecard.dev/viewer/?uri=github.com/aarongeorge97/agent-ops-contract) [![codeql](https://github.com/aarongeorge97/agent-ops-contract/actions/workflows/codeql.yml/badge.svg)](https://github.com/aarongeorge97/agent-ops-contract/actions/workflows/codeql.yml)
 
 **Rules for AI agents that live in code, not in a prompt.**
 

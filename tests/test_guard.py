@@ -54,7 +54,7 @@ def test_every_attempt_is_audited(tmp_path):
     with pytest.raises(OutboundBlocked):
         g.send(MSG)
     g.send(MSG, Approval("aaron", MSG.digest()))
-    events = [json.loads(l)["event"] for l in (tmp_path / "audit.jsonl").read_text().splitlines()]
+    events = [json.loads(line)["event"] for line in (tmp_path / "audit.jsonl").read_text().splitlines()]
     assert events == ["blocked", "sent"]
 
 

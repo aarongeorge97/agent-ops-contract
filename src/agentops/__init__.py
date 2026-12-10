@@ -9,4 +9,4 @@ __all__ = [
     "OutboundBlocked", "Rule", "SendGuard", "assert_preview_only", "build_bundle",
     "default_rules", "lint_text", "lint_tree", "publish",
 ]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
